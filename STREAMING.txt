@@ -1,0 +1,64 @@
+TypeDance -Minuit-!!
+実況・配信ガイドライン　/　Streaming and sharing
+2026-12-28
+
+日本語
+
+ゲームの実況、ライブ配信、動画投稿を歓迎します。
+個人・法人を問わず、事前の連絡や申請は不要です。
+
+  ○ 全7章、両主人公、エンディングまで公開できます。
+  ○ 実況あり・なし、攻略、レビュー、切り抜き、アーカイブ、
+    スクリーンショット、サムネイルに利用できます。
+  ○ プレイ中のゲーム内音楽をそのまま流せます。
+  ○ 広告、投げ銭、メンバーシップ、スポンサーによる収益化もできます。
+
+タイトルや概要欄に「TypeDance -Minuit-!!」と添えていただけるとうれしいです。
+終盤の内容にはネタバレのひとことをおすすめします。どちらも任意です。
+動画に MIT ライセンスの全文を表示する必要はありません。
+
+ゲームの共有と素材の扱い
+
+  ・ゲームを紹介するときは、配布用 ZIP 一式をそのまま無料で再配布できます。
+  ・HTML のマークアップ、CSS、JavaScript のプログラム部分は MIT ライセンスです。
+    コードの複製・改変・再配布には同梱の LICENSE.txt が適用されます。
+  ・イラスト、アニメーション、音楽、物語、台詞、譜面データは、HTML に
+    埋め込まれていても上記のコードとは別の扱いです。ゲームのプレイ、
+    上記の配信・投稿および一式の共有を許可します。素材の抜き出し販売、
+    楽曲だけの投稿、ほかの作品への素材転用、独占的な権利登録は
+    この許可の対象外です。
+
+この案内は、制作者が許諾できる権利の範囲で適用されます。各サービスの
+規約に従ってください。追加する音楽や映像等の権利は各自でご確認ください。
+配信サービスの自動判定や収益化の可否を保証するものではありません。
+
+────────────────────────────────────
+
+English
+
+You may stream, record, share and monetize gameplay. Individuals and
+organizations may do so without contacting the creators first.
+
+  • Show all seven chapters, both routes and the ending.
+  • Post with or without commentary. Guides, reviews, clips, archived
+    streams, screenshots and thumbnails are welcome.
+  • Keep the in-game soundtrack audible during play.
+  • Earn revenue from ads, tips, memberships and sponsorships.
+
+A mention of TypeDance -Minuit-!! and a spoiler warning for late scenes
+are appreciated and optional. Videos need no on-screen license text.
+
+Sharing the game and using its assets
+
+  • You may share the complete, unchanged distribution ZIP free of charge.
+  • The HTML markup, CSS and JavaScript program code use the MIT License.
+    See LICENSE.txt for the terms covering copies and modifications.
+  • The illustrations, animations, music, story, dialogue and chart data
+    have separate terms even when embedded in HTML. Permission covers
+    playing the game, the publications described above and sharing the
+    complete package. It excludes selling extracted assets, soundtrack-only
+    uploads, reusing assets in other projects and exclusive rights claims.
+
+These permissions cover rights the creators can grant. Follow your
+platform's rules and clear any media you add. Platform decisions on
+automated claims or monetization are outside the creators' control.

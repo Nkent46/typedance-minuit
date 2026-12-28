@@ -1,0 +1,50 @@
+#tutorial{position:absolute;inset:0;--mint:#bfe5df;--chalk:#fffcf5;color:var(--chalk);font-family:"Segoe UI","Yu Gothic UI",sans-serif}
+#tutorial header{position:absolute;inset:0 0 auto;height:6.9cqw;display:flex;align-items:center;justify-content:center;background:#1e1c20fa;border-bottom:.16cqw solid var(--mint);padding-top:.6cqw}
+.lessonBrand{position:absolute;left:3.5cqw;font:italic 2.08cqw Georgia,serif;letter-spacing:-.07cqw}
+.lessonBrand i{color:var(--mint);font-size:1.44cqw}
+.lessonChapter{font-size:1.07cqw;font-weight:600;letter-spacing:.28cqw;color:var(--mint)}
+#lessonLanguage{position:absolute;right:10.5cqw;border:1px solid #fff6}
+#lessonLanguage button[aria-pressed=true]{color:var(--ink);background:var(--milk)}
+#lessonLanguage button[aria-pressed=false]{color:var(--milk)}
+#lessonCaption{position:absolute;left:3.5cqw;top:9.2cqw;font:600 1.13cqw/1.3 "Segoe UI",sans-serif;text-align:center;letter-spacing:.17cqw;background:#201f22ea;padding:.65cqw 1.4cqw;white-space:nowrap;outline:1px solid #fff9;outline-offset:-.24cqw}
+#lessonCard{position:absolute;inset:6.9cqw 0 0 49.4cqw;background:linear-gradient(120deg,#201f22f2,#1f1e21fc);border-left:1px solid #ada7a0;display:flex;flex-direction:column;text-align:center;align-items:center;padding:2.8cqw 4.25cqw 3.15cqw}
+#lessonTabs,#lessonCard footer{width:100%;display:flex;align-items:center;justify-content:space-between}
+#lessonTabs{gap:1.08cqw}
+#lessonTabs button{flex:1;font:italic 1.73cqw/1.55 Georgia,serif;border-bottom:.12cqw solid #fff3;color:#c7c2c6;padding-bottom:.5cqw}
+#lessonTabs span{font:600 .91cqw "Segoe UI",sans-serif;letter-spacing:.04cqw;margin-right:.36cqw}
+#lessonTabs button:is([aria-current=step],:hover){border-color:var(--mint);color:var(--mint)}
+#lessonCard h2{font:400 3.08cqw/1.2 Georgia,"Yu Mincho",serif;letter-spacing:.024cqw;margin:1.9cqw 0 1.04cqw}
+#tutorial:lang(en) h2{font-style:italic;font-size:3.4cqw}
+#lessonHint{font-size:1.33cqw;line-height:1.62;min-height:4.42cqw;color:#f6f2ea;white-space:pre-line;text-wrap:balance}
+#lessonExercise{display:grid;place-items:center;width:100%;flex:1;position:relative}
+#tutorial kbd{font:500 2.56cqw/1 Georgia,serif;display:grid;place-items:center;border:1px solid #fff8;padding:0;color:var(--chalk)}
+#lessonMove{display:grid;grid-template-columns:repeat(3,5.65cqw);grid-auto-rows:5.08cqw;gap:.65cqw}
+#lessonMove kbd{background:#ffffff0a;border-radius:.38cqw;box-shadow:0 .2cqw #ffffff4f}
+#lessonMove kbd:first-child{grid-column:2}
+#lessonMove kbd:nth-child(2){grid-column:1}
+#lessonMove kbd.suggest{background:var(--mint);border-color:var(--mint);box-shadow:0 .2cqw #73918a,0 0 1.4cqw #99fbee29;color:var(--ink)}
+#lessonMove kbd.pressed{color:var(--ink);background:var(--chalk);box-shadow:none;transform:translateY(.2cqw)}
+#lessonStatus{display:grid;place-items:center;min-height:2.7cqw;font-size:1.34cqw;font-weight:600;color:var(--mint);padding-bottom:.78cqw;letter-spacing:.04cqw}
+#lessonStatus[data-tone=retry]{color:#ffcbb7}
+#lessonStatus[data-tone=done]::before{content:"✦";position:absolute;left:7cqw;color:var(--mint)}
+#lessonCard footer{border-top:1px solid #fff3;padding-top:1.53cqw}
+#skipTutorial{font-size:1.22cqw;line-height:2.6;color:#e8e4df}
+#skipTutorial:hover{text-decoration:underline;color:var(--mint)}
+#lessonNext{width:16cqw;min-height:3.94cqw;background:var(--chalk);color:var(--ink);font:600 1.37cqw "Segoe UI","Yu Gothic UI",sans-serif}
+#lessonNext:hover{background:var(--mint)}
+#lessonDance{height:14.7cqw;position:relative;width:33cqw;display:flex;overflow:hidden;border-left:1px solid #fff2;background:repeating-linear-gradient(#fff1 0 1px,transparent 1px 3.68cqw)}
+#lessonDance>div{position:relative;flex:1;height:100%;border-right:1px solid #fff2}
+#lessonDance kbd,#lessonNote{position:absolute;top:79%;left:50%;border-radius:50%;width:5.35cqw;aspect-ratio:1;transform:translate(-50%,-50%)}
+#lessonDance kbd{color:#c7c1c3;outline:1px solid #fff3;outline-offset:-.33cqw}
+#lessonDance .upcoming kbd{outline-color:var(--mint);color:var(--mint);border-color:var(--mint)}
+#lessonDance .passed kbd{background:var(--mint);color:var(--ink)}
+#lessonNote{width:4.3cqw;background:var(--chalk);color:var(--ink);display:grid;place-items:center;font:500 2.48cqw/1 Georgia,serif;outline:1px solid var(--ink);outline-offset:-.22cqw}
+#lessonNote.ready{background:var(--mint);box-shadow:0 0 1.5cqw #bfe5dfaa}
+#lessonCall{font:italic 2.02cqw/1.45 Georgia,serif}
+#lessonWord{display:flex;gap:.22cqw;justify-content:center;font:600 3.32cqw/1.25 Georgia,serif;margin:1.26cqw 0}
+#lessonWord span{display:grid;place-items:center;width:3.55cqw;border-bottom:1px solid #fdf5e84a}
+#lessonWord .typed{color:var(--mint);border-color:var(--mint)}
+#lessonWord .current{color:var(--ink);background:var(--chalk)}
+#lessonSpace{display:flex;align-items:center;justify-content:center;gap:.8cqw;color:#ddd8d3;font-size:1.2cqw}
+#lessonSpace kbd{font:600 1.25cqw "Segoe UI",sans-serif;letter-spacing:.08cqw;padding:.38cqw 2cqw;border-radius:.22cqw}
+#lessonSpace.now kbd{color:var(--ink);background:var(--mint)}

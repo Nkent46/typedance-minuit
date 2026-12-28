@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#231f26">
+<meta name="description" content="TypeDance -Minuit-!! 操作ガイド。移動、ダンス、口論の遊び方と得点の仕組み。A Japanese and English guide to movement, dance, typing and scoring.">
+<title>操作ガイド｜TypeDance -Minuit-!!</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='19' fill='%23231f26'/%3E%3Cpath d='M20,2Q21,19,36,20Q21,21,20,38Q19,21,4,20Q19,19,20,2' fill='%23b7dcd6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="g1_guide.css">
+<script src="g2_reader.js" defer></script>
+</head>
+<body id="top">
+<header>
+<div class="wrap topbar">
+<a href="#top" class="brand">
+<svg viewBox="0 0 44 44" aria-hidden="true"><g fill="none" stroke="currentColor"><circle cx="22" cy="22" r="16.5"/><circle cx="22" cy="22" r="13.5"/><path d="M9 9L35 35M9 35L35 9"/></g><path fill="currentColor" d="M22 0Q23 21 42 22Q23 23 22 44Q21 23 2 22Q21 21 22 0"/></svg>
+<span>Minuit</span><small data-en="Player’s guide">操作ガイド</small>
+</a>
+<nav aria-label="目次" data-label="Contents">
+<a href="#start" data-en="Getting started">はじめ方</a>
+<a href="#dance" data-en="Dance">ダンス</a>
+<a href="#quarrel" data-en="Quarrel">口論</a>
+<a href="#score" data-en="Scoring">得点</a>
+</nav>
+<div class="lang" role="group" aria-label="言語" data-label="Language">
+<button type="button" lang="ja" data-locale="ja" aria-pressed="true">日本語</button>
+<button type="button" lang="en" data-locale="en" aria-pressed="false">English</button>
+</div>
+</div>
+</header>
+<main>
+<section class="cover">
+<div class="wrap poster">
+<img class="duo" alt="背中合わせのルシアンとコレット" data-alt="Lucien and Colette standing back to back" src="images/duo.webp" width="1024" height="1536">
+<div class="headline">
+<div class="eyebrow">Dance <b>✦</b> Quarrel</div>
+<h1>TypeDance <span>-Minuit-!!</span></h1>
+<p class="tag" data-en="Find the beat. Have the last word.">星を踏んで、言い返そう。</p>
+<p class="intro" data-en="At midnight, every clock in Paris stops. Chase a figure in white sleeves through seven chapters of dance and typing.">零時、パリじゅうの時計が止まった。<br>白い袖の人影を追う、ダンスとタイピングの全7章。</p>
+<a class="first" href="#start"><span data-en="How to play">遊び方を見る</span><span aria-hidden="true">↓</span></a>
+</div></div>
+</section>
+<nav class="shortcuts" aria-label="操作早見表" data-label="Controls at a glance">
+<div class="wrap">
+<a href="#move"><span class="keyrow"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span><span data-en="Move">移動</span></a>
+<a href="#steps"><span class="keyrow"><kbd>J</kbd><kbd>K</kbd><kbd>L</kbd><kbd>;</kbd></span><span data-en="Dance">ダンス</span></a>
+<a href="#quarrel"><span class="keyrow"><kbd>A–Z</kbd><kbd>Space</kbd></span><span data-en="Type">口論</span></a>
+</div>
+</nav>
+<section id="start" class="wrap section grid">
+<div>
+<div class="folio">01 <i></i> Start</div>
+<h2 data-en="Your first song">最初の一曲</h2>
+<ol>
+<li data-en="Extract the entire game ZIP. Open index.html in Chrome or Edge on a PC. Use a keyboard set to Latin letters.">ゲームの ZIP をすべて展開し、PC の Chrome または Edge で index.html を開きます。キーボードは英数入力に。</li>
+<li data-en="Choose Lucien or Colette with A or D. Pick chapter 1 with the number key, choose your dialogue language and select Story Mode.">A・D でルシアンかコレットを選び、数字キーの 1 で第1章へ。会話の言語を選び、Story Mode を押します。</li>
+<li data-en="Advance the story with Enter. A short tutorial after the conversation lets you try moving, dancing and typing before the music starts.">Enter で会話を読み進めると、移動・ダンス・口論を順に試せます。練習を終えると、曲の最初から本番スタート。</li>
+</ol>
+</div>
+<figure>
+<button class="shot" aria-haspopup="dialog" aria-label="練習画面を拡大" data-label="Enlarge tutorial">
+<img id="tutorial" width="1280" height="720" src="images/tutorial-ja.png" alt="第1章で星まで移動する練習。次に押すキーが光る" data-alt="Chapter 1 tutorial with the suggested movement keys lit up">
+</button>
+<figcaption><span class="fig-no">I</span><span data-en="Enter advances the lesson. Esc skips straight to battle.">Enter で次の練習へ。Esc でいつでも本番へ。</span></figcaption>
+</figure>
+</section>
+<section id="dance" class="wrap section grid">
+<figure>
+<button class="shot" aria-haspopup="dialog" aria-label="ダンス画面を拡大" data-label="Enlarge dance screen">
+<img src="images/dance.png" loading="lazy" width="1280" height="720" alt="左側に床の星、右側に音符と判定の輪、下部に MOVE と FLOOR" data-alt="Floor star on the left, notes and rings on the right, MOVE and FLOOR along the bottom">
+</button>
+<figcaption><span class="fig-no">II</span><span data-en="MOVE suggests a direction. FLOOR previews the bonus on your next step.">左下の MOVE は移動のヒント。FLOOR は次の一打の位置ボーナスです。</span></figcaption>
+</figure>
+<div>
+<div class="folio">02 <i></i> Dance</div>
+<h2 data-en="Two hands, one beat">左手で移動、右手でダンス</h2>
+<div id="move" class="move">
+<div class="arrows" aria-label="移動キー" data-label="Movement keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></div>
+<p data-en="Hold W to move back, S to come closer, A to go left and D to go right. Stand on the solid star. The dotted ring marks your next stop.">W で奥、S で手前、A・D で左右へ。押し続けて、足元を星の中心に合わせます。点線の輪は次の行き先です。</p>
+</div>
+<div id="steps">
+<p data-en="When a note meets its ring, tap the matching key once. The last lane uses the semicolon next to L.">音符が下の輪に重なる瞬間に、同じキーを一度押します。最後の列は L の右隣、セミコロンです。</p>
+<div class="poses">
+<div><kbd>J</kbd><span data-en="Sweep left">左払い</span></div>
+<div><kbd>K</kbd><span data-en="Reach up">伸び</span></div>
+<div><kbd>L</kbd><span data-en="Dip">しゃがみ</span></div>
+<div><kbd>;</kbd><span data-en="Sweep right">右払い</span></div>
+</div>
+</div>
+</div>
+</section>
+<section id="quarrel" class="night">
+<div class="wrap section grid">
+<div>
+<div class="folio">03 <i></i> Quarrel</div>
+<h2 data-en="Four beats to reply">4拍で言い返す</h2>
+<p data-en="Watch the four-beat countdown at the top. Once it reads Typing and TYPE NOW appears, type the large English reply from left to right. Your feet stay still.">画面上の切り替え予告は4拍前から。Typing に変わり、TYPE NOW が出たら、中央の大きな英語の返事を左から打ちます。口論中は足元が固定されます。</p>
+<div class="sample">
+<div class="example" aria-label="WIDE AWAKE"><span>WIDE</span><kbd>␣</kbd><span>AWAKE</span></div>
+<span data-en="Press Space for ␣. The space counts too.">␣ は Space で入力。空白も1文字です。</span>
+</div>
+<p data-en="Each line lasts four beats. You keep credit for every correct character, even on an unfinished line. After a typo, retry the highlighted letter. Press your movement keys again when Dance returns.">1行の制限時間は4拍。打ちかけでも正解した文字の点数は残ります。間違えたら光っている文字をもう一度。Dance に戻ったら、移動キーを押し直しましょう。</p>
+</div>
+<figure>
+<button class="shot" aria-haspopup="dialog" aria-label="口論画面を拡大" data-label="Enlarge typing screen">
+<img src="images/quarrel.png" loading="lazy" width="1280" height="720" alt="相手のひと言に WIDE AWAKE と返す。白く光った文字が次の入力" data-alt="Reply with WIDE AWAKE. The white square highlights the next letter.">
+</button>
+<figcaption><span class="fig-no">III</span><span data-en="The top line is your rival’s. Look below for NEXT LINE to plan your reply.">上段は相手のセリフ。下の NEXT LINE には次の返事が出ます。</span></figcaption>
+</figure>
+</div>
+</section>
+<section id="score" class="wrap grid section">
+<div>
+<div class="folio">04 <i></i> Score</div>
+<h2 data-en="How to win">勝負の決まり方</h2>
+<p data-en="Finish with more points than your rival to win. Time your step perfectly on the center of the star to earn 150 points in one tap.">曲が終わった時に、相手より得点が高ければ勝利。星の中心でタイミングもぴったりなら、一打で150点を狙えます。</p>
+</div>
+<dl>
+<div><dt>Perfect</dt><dd data-en="Right on the beat">ぴったりの一打</dd><dd>100</dd></div>
+<div><dt>Good</dt><dd data-en="Slightly early or late">少し早い・遅い一打</dd><dd>60</dd></div>
+<div><dt>Floor</dt><dd data-en="Closer to the star, more points">星の中心に近いほど加点</dd><dd>+0–50</dd></div>
+<div><dt>Quarrel</dt><dd data-en="Each correct letter or space">空白を含む正解1文字ごと</dd><dd>20</dd></div>
+</dl>
+</section>
+<section class="wrap extras">
+<h2 data-en="Quick answers">知っておくと便利なこと</h2>
+<details>
+<summary data-en="How do I play a song directly?">好きな曲だけ遊ぶには？</summary>
+<p data-en="Select a chapter with 1–7 on the title screen. Story wins unlock that chapter in Battle Mode for the chosen lead. Switch on Free Play for instant access to all seven.">タイトルで 1〜7 の数字キーを押して章を選びます。Story Mode で勝つと、その主人公でその章の Battle Mode が開きます。Free Play にチェックを入れれば全7曲をすぐに遊べます。</p>
+</details>
+<details>
+<summary data-en="How do I pause or resume?">途中で休みたくなったら？</summary>
+<p data-en="Press Esc in battle to pause, then Esc again to resume. Esc during dialogue takes you to the title screen. Progress is saved locally when browser storage is available. Keep the same browser and file location.">バトル中は Esc で一時停止、もう一度 Esc で再開します。会話中の Esc はタイトルへ。保存機能が使える場合、進行はブラウザーに記録されます。同じブラウザーとファイルの場所で遊ぶのがおすすめです。</p>
+</details>
+<details>
+<summary data-en="May I stream the game or use it as inspiration?">実況や配信、作品づくりの参考にしてもいい？</summary>
+<p data-en="Streams and monetized gameplay videos with the game audio are welcome through the ending. If the game inspires your own work, a mention of TypeDance -Minuit-!! would be lovely and is optional. See STREAMING.txt for media permissions and LICENSE.txt for code terms.">ゲーム内の音楽を含め、エンディングまで実況・配信・収益化を歓迎します。作品づくりの参考にした場合は「TypeDance -Minuit-!! を参考にしました」と添えていただけるとうれしいです。参考にした旨の記載は任意です。素材の扱いは同梱の STREAMING.txt、コードの利用条件は LICENSE.txt をご覧ください。</p>
+</details>
+</section>
+</main>
+<footer><div class="wrap"><span>TypeDance -Minuit-!!</span><a href="#top" data-en="Back to top ↑">ページ上部へ ↑</a></div></footer>
+<dialog id="viewer"><form method="dialog"><button aria-label="閉じる" data-label="Close">×</button></form><img alt=""></dialog>
+</body>
+</html>

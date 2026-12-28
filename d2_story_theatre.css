@@ -1,0 +1,162 @@
+.titleCopy{top:5.9%}
+.crest{width:21cqw;height:4.6cqw}
+h1{font-size:8.24cqw;margin-bottom:1.04cqw}
+h1 span{font-size:3.3cqw}
+.casting{margin-top:1.86cqw;margin-bottom:1.18cqw}
+.stagePick,#stages,#modePick,.modePick,#readControls,.scriptHead,.storyBar,.edition{display:flex;align-items:center;justify-content:center}
+.stagePick{gap:1.45cqw;margin-bottom:1.65cqw;font:600 .91cqw "Segoe UI",sans-serif;letter-spacing:.2cqw}
+#stages{gap:.54cqw}
+#stages button{position:relative;font:italic 1.45cqw Georgia,serif;border-radius:100%;width:3.04cqw;height:3.04cqw;border:1px solid #a5a29c;background:#fff9}
+#stages button:hover{border-color:var(--accent);color:var(--accent);background:white}
+#stages button[aria-pressed=true]{background:var(--ink);color:var(--milk);outline:1px solid var(--ink);outline-offset:.16cqw}
+#stages button.cleared::after{content:"✦";position:absolute;left:38%;top:86%;font-size:1.1cqw;color:#34696b;text-shadow:0 .03cqw .1cqw white}
+#modePick{gap:.8cqw}
+.modePick{width:16.4cqw;height:4.17cqw;gap:.72cqw;font-size:1.65cqw;letter-spacing:-.045cqw;border:1px solid var(--ink);background:#fff9}
+.modePick[aria-pressed=true]{color:var(--milk);background:var(--ink);box-shadow:inset 0 0 0 .28cqw var(--ink),inset 0 0 0 calc(.28cqw + 1px) #fff6}
+.modePick:hover{color:white;background:#445b5c}
+.modePick small{font:600 .72cqw "Segoe UI",sans-serif;border:1px solid #fff8;letter-spacing:.06cqw;padding:.17cqw .24cqw}
+.modePick[aria-pressed=false] small{display:none}
+.modePick[aria-pressed=false]:before,.modePick[aria-pressed=false]:after{content:"✦";font-size:.8cqw;margin:0 .37cqw}
+#storyScene{position:absolute;inset:0;background:linear-gradient(0deg,#322f3526,#fff0 58%,#fffcf736);color:var(--ink)}
+#portraits{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.storyBar{position:absolute;top:0;left:0;width:100%;height:6.75cqw;background:#1d1b20f5;color:#fcfaf5;font:600 1cqw "Segoe UI",sans-serif;letter-spacing:.17cqw;text-transform:uppercase;padding-top:.6cqw;border-bottom:solid .18cqw #a4c6c5}
+.storyBar span:first-child{color:#c1e4de}
+#leaveStory{position:absolute;left:3.8cqw;font:italic 1.6cqw Georgia,serif;color:#fcfaf5}
+#exchange{position:absolute;left:31.8%;top:24%;width:36.4%;background:#fffdf8f5;text-align:center;padding:2.1cqw 1.3cqw 1.7cqw;border:1px solid #625b5966;box-shadow:0 .5cqw 2.5cqw #22181d21;outline:1px solid #958e82;outline-offset:-.48cqw}
+.edition{gap:1cqw;font:600 1cqw "Segoe UI",sans-serif;text-transform:uppercase;letter-spacing:.33cqw;color:#436162}
+.edition i{width:4cqw;border-top:1px solid #79908e}
+#storyCall{font:italic 3.1cqw/1.16 "Times New Roman",serif;letter-spacing:-.09cqw;margin:1.27cqw 0 1.42cqw;overflow-wrap:anywhere}
+#storyCall:before{content:"“"}
+#storyCall:after{content:"”"}
+#script{position:absolute;bottom:6.8%;left:7%;width:86%;height:20.65cqw;text-align:center;background:linear-gradient(108deg,#1e1c20fa,#2d2b31f7);color:var(--milk);outline:1px solid #fffbef8c;outline-offset:-.57cqw;padding:1.65cqw 3.1cqw;box-shadow:0 1cqw 2.6cqw #1114}
+.scriptHead{position:relative;height:2.1cqw;justify-content:space-between;font:600 .87cqw "Segoe UI",sans-serif;letter-spacing:.16cqw;color:#ddd7d3}
+.scriptHead b{font:italic 1.72cqw Georgia,serif;color:#fdfbf8;letter-spacing:.03cqw}
+
+#storyContext{font:1.44cqw/2.55cqw Georgia,"Yu Mincho",serif;color:#ded9d3}
+#replySubtitle{font:1.95cqw/3.5cqw "Yu Mincho","Yu Gothic UI",serif;color:#fffdf9}
+#script .scriptHead{border-bottom:1px solid #fffbef52;padding-bottom:.62cqw}
+#script #storyContext{margin-top:.74cqw}
+#script #storyReply{font:italic 2.3cqw/3.45cqw "Times New Roman",serif;letter-spacing:.09cqw;color:#b9dfd9;white-space:pre}
+#storyScene:lang(en) #script #storyReply{font-size:3.1cqw;line-height:6.95cqw}
+#script #storyReply:before{content:"“"}
+#script #storyReply:after{content:"”"}
+#readControls{position:absolute;bottom:1.46cqw;left:3.1cqw;right:3.1cqw;gap:1.42cqw}
+#reread{margin-right:auto;color:#d5d1ce}
+#lineNumber{color:#b9dfd9;font-size:1.04cqw;letter-spacing:.21cqw}
+#lineNumber:before{content:'✦';margin-right:.76cqw}
+#readControls button{font:italic 1.4cqw Georgia,serif;padding:.48cqw .86cqw}
+#readControls #nextLine{background:var(--milk);color:#201f22;min-width:13cqw;padding:.7cqw 1.2cqw;font-style:normal}
+#nextLine:not(:disabled):hover{background:#b9dfd9}
+#readControls button:disabled{opacity:.38;cursor:default}
+#prevLine:not(:disabled):hover,#leaveStory:hover{color:#b9dfd9}
+#summary #advanceStage:not([hidden])+#again{margin-top:.65cqw;background:transparent;color:var(--ink);font-size:1.35cqw;height:2.6cqw}
+#summary #advanceStage:not([hidden])+#again:before,#summary #advanceStage:not([hidden])+#again:after{display:none}
+#summary #review{margin-top:0}
+.settings,.languages,.settings label,.readingButtons{display:flex;align-items:center;justify-content:center}
+.settings{margin-top:1.15cqw;gap:1.9cqw}
+.languages{gap:.1cqw}
+.languages span,.settings label{font:600 .94cqw "Segoe UI",sans-serif;letter-spacing:.07cqw}
+.languages span{margin-right:.7cqw}
+.languages button{font:600 1cqw "Segoe UI","Yu Gothic UI",sans-serif;letter-spacing:.04cqw;padding:.32cqw .72cqw;line-height:1.3}
+#language{border-bottom:1px solid #24232770}
+.languages button[aria-pressed=true]{background:var(--ink);color:var(--milk)}
+.settings label{gap:.4cqw;cursor:pointer}
+#freePlay{width:1.08cqw;height:1.08cqw;accent-color:var(--ink);margin:0}
+#start:disabled{opacity:.48;cursor:help;background:#efeeedab;color:var(--ink)}
+#start:disabled:before,#start:disabled:after{content:""}
+#start:disabled span:after{content:"  /  Locked";font:600 .82cqw "Segoe UI",sans-serif}
+#storyLanguage{position:absolute;right:10.6cqw;outline:1px solid #fff5}
+#storyLanguage button[aria-pressed=true]{color:var(--ink);background:var(--milk)}
+#storyLanguage button[aria-pressed=false]:hover{color:#b9dfd9}
+#temporary{color:#365b5e}
+#temporary:not(:empty){padding:.14cqw .38cqw;border:1px solid #365b5e}
+#exchange{top:33%;transform:translateY(-50%);padding:1.85cqw 1cqw}
+#storyCall{font-size:2.75cqw;margin:1cqw 0 .67cqw}
+#callSubtitle{font:1.32cqw/1.55 "Yu Mincho",serif}
+#storyScene:lang(en) #storyCall{margin-bottom:0}
+#script{padding-top:1.35cqw}
+#sceneTitle{position:absolute;top:25%;left:28%;width:44%;padding:1.65cqw 1cqw 1.6cqw;text-align:center;background:linear-gradient(96deg,#fffdf800,#fffdf8ed 16%,#fffdf8f5 84%,#fffdf800);text-shadow:0 .07cqw .3cqw white}
+#place{font:600 1.08cqw "Segoe UI","Yu Gothic UI",sans-serif;letter-spacing:.17cqw;color:#355657}
+#episode{font-size:3.05cqw;line-height:1.22;margin:.76cqw auto 0;letter-spacing:-.1cqw;max-width:36cqw;text-wrap:balance}
+#episode:after{content:"✦";display:block;color:#527071;font-size:1.25cqw;margin-top:.86cqw}
+#textPanel{position:absolute;left:7%;bottom:6.8%;width:86%;height:20.65cqw;padding:1.7cqw 3.4cqw;background:linear-gradient(108deg,#1e1c20fa,#2d2b31f7);color:var(--milk);outline:1px solid #fffbef87;outline-offset:-.65cqw;box-shadow:0 1cqw 2.5cqw #1113}
+#textPanel .scriptHead{font-size:1.12cqw;letter-spacing:.15cqw;color:#b9dfd9;padding-bottom:.7cqw;border-bottom:1px solid #eee5}
+#pageText{display:flex;align-items:center;min-height:11.05cqw;line-height:1.67;font-size:1.94cqw;letter-spacing:.015cqw;text-wrap:pretty}
+#pageText.long{font-size:1.76cqw}
+.readingButtons{justify-content:flex-end;gap:2.45cqw;font-size:1.4cqw}
+.readingButtons button:first-child{margin-right:auto}
+.readingButtons button:hover,#reread:hover{color:#82bdb7}
+.readingButtons button:disabled{opacity:.35;cursor:default}
+#readNext{background:var(--milk);color:var(--ink);padding:.65cqw 1.35cqw;min-width:11.4cqw}
+#readNext:hover{background:#b9dfd9}
+#storyScene:lang(ja){font-family:"Yu Mincho","MS Mincho",serif}
+#storyScene:lang(ja) #episode{font:500 2.78cqw/1.35 "Yu Mincho",serif;letter-spacing:.13cqw}
+#storyScene:lang(ja) #pageText{font-size:1.79cqw;line-height:1.82}
+#storyScene:lang(ja) #pageText.long{font-size:1.67cqw}
+#storyScene:lang(ja) :is(#leaveStory,.readingButtons button,#readControls button){font:500 1.2cqw/1.5 "Yu Gothic UI",sans-serif}
+#storyScene:lang(ja) .scriptHead b{font:500 1.43cqw "Yu Mincho",serif}
+#summary #afterLoss{margin-top:.1cqw}
+#summary #review,#summary #afterLoss,#summary #home{padding:.55cqw 1.2cqw}
+#prose{position:absolute;inset:0;pointer-events:none}
+#textPanel{pointer-events:auto}
+#portraits,#voices{mask-image:linear-gradient(black 62%,transparent 83%)}
+.languages button{transition:none}
+#storyLanguage button[aria-pressed=false]{color:var(--milk)}
+#storyScene:lang(ja) #readNext{min-width:12cqw}
+#textPanel .scriptHead,#script .scriptHead{font-variant-numeric:tabular-nums}
+#storyScene:lang(ja) #pageText{font-family:"Yu Mincho","Yu Gothic UI",serif}
+#stageHint{margin-top:.88cqw;color:#395753;font:500 1.03cqw/1.5 "Segoe UI","Yu Gothic UI",sans-serif}
+#sceneTitle{top:33%;transform:translateY(-50%)}
+#episode{font-size:2.85cqw}
+#storyScene:lang(ja) #episode{font-size:2.68cqw}
+#voices,#voices img{position:absolute;pointer-events:none}
+#voices{inset:0}
+#voices img{aspect-ratio:12/19}
+#storyScene[data-guest=true] #sceneTitle{left:36%;width:37%}
+#storyScene[data-guest=true] #exchange{left:37.4%;width:32.8%}
+#storyScene[data-guest=true] #storyCall{font-size:2.5cqw}
+#storyScene[data-guest=true] #episode{font-size:2.46cqw}
+#storyScene[data-guest=true] #place{letter-spacing:.1cqw}
+#letter{position:absolute;left:38.6%;top:20%;width:31.6%;height:14.8cqw;padding:2.9cqw 1.1cqw 0;text-align:center;background:linear-gradient(145deg,#fcfaf4,#ede8df);color:#343036;outline:1px solid #80756894;outline-offset:-.48cqw;box-shadow:0 .8cqw 2cqw #15101b38;transform:rotate(-4deg);font:italic 1.14cqw/1.6 Georgia,"Yu Mincho",serif}
+#letterOffice{letter-spacing:.16cqw}
+#letterRecipient{display:block;font-size:1.97cqw;font-weight:400;line-height:2.24;margin:auto;border-bottom:1px solid #342d3535;width:86%}
+#letterSender{display:block;text-align:right;margin:1.1cqw 1.6cqw;color:#3f5354}
+#letter .postmark{position:absolute;right:1.42cqw;top:1.25cqw;display:grid;align-content:center;width:3.6cqw;height:3.6cqw;color:#6e4c4aca;font:600 .57cqw/1.4 Georgia,serif;letter-spacing:.07cqw;border-radius:50%;border:1px solid;outline:1px solid;outline-offset:-.24cqw;transform:rotate(16deg)}
+#storyScene:lang(ja) #letter{font-style:normal}
+#storyScene:lang(ja) #letterSender{font-style:normal}
+@media(prefers-reduced-motion:no-preference){
+  #letter{animation:unseal .52s ease-out both}
+  @keyframes unseal{from{opacity:0;transform:translate(6%,-27%) rotate(5deg)}to{opacity:1;transform:rotate(-4deg)}}
+}
+#starHand{position:absolute;left:38.5%;top:14%;width:32%;height:37%;overflow:visible;filter:drop-shadow(0 .45cqw .6cqw #241b1859)}
+#starHand[hidden]{display:none}
+@media(prefers-reduced-motion:no-preference){
+  #starHand .aligned{animation:findNorth 1s cubic-bezier(.18,.67,.34,1) both}
+  @keyframes findNorth{from{transform:rotate(-74deg) scale(.62);opacity:0}to{transform:rotate(0deg) scale(1);opacity:1}}
+}
+#prose #textPanel #sceneTitle{position:static;transform:none;width:auto;padding:0;background:none;text-shadow:none;white-space:nowrap}
+#prose #textPanel #sceneTitle:not([hidden]){display:flex;align-items:center;gap:1.1cqw}
+#prose #textPanel #place{font:500 1cqw/1.1 "Segoe UI","Yu Gothic UI",sans-serif;letter-spacing:.065cqw;color:#d0cac6}
+#prose #textPanel #episode{font:500 1.27cqw/1.15 Georgia,"Yu Mincho",serif;margin:0;letter-spacing:.055cqw;color:#fffcf6}
+#prose #textPanel #episode:before{content:"✦";margin-right:1.1cqw;font-size:.9cqw;color:#a4c6c5}
+#prose #textPanel #episode:after{content:none}
+#storyScene[data-homeward=true]{isolation:isolate;background:#201f22}
+#homeward{position:absolute;top:4%;left:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+#storyScene[data-homeward=true] :is(#portraits,#voices){display:none}
+#storyScene[data-homeward=true] #textPanel{left:0;bottom:0;width:100%;height:19%;padding:1.05cqw 4cqw 1.4cqw;outline:none;border-top:solid .13cqw #a4c6c5}
+#storyScene[data-homeward=true] #pageText{display:block;align-content:center;width:64cqw;min-height:6cqw;margin:auto;text-align:center;text-wrap:balance;line-height:1.42}
+#storyScene[data-homeward=true] .readingButtons{position:absolute;inset:3.15cqw 4cqw auto;height:6cqw}
+#storyScene[data-shot="departure"]{background:linear-gradient(#15141ec9,#28273395 56%,#14141dd9)}
+#storyScene:is([data-shot="street"],[data-shot="morning"],[data-shot="notice"]) #textPanel{bottom:3.4%}
+@media(prefers-reduced-motion:no-preference){
+  #storyScene[data-shot="departure"]::before,#storyScene[data-shot="street"]::before{content:"";position:absolute;inset:0;background:#17161b;pointer-events:none;animation:fromBlack .8s ease-out both}
+  #storyScene[data-shot="departure"]::before{animation:lightsOut 2s ease-in-out both}
+  #storyScene[data-shot="gate"] #homeward{animation:takeStage .7s ease-out both}
+  #storyScene[data-shot="street"] :is(.storyBar,#textPanel){animation:takeStage .55s 1.6s ease-out both}
+  #storyScene[data-shot="street"]:focus-within :is(.storyBar,#textPanel){animation:none}
+  #storyScene[data-shot="waiting"] #portraits{animation:takeStage .6s ease-out both}
+  @keyframes fromBlack{from{opacity:1}to{opacity:0}}
+  @keyframes lightsOut{from{opacity:0}to{opacity:.6}}
+  @keyframes takeStage{from{opacity:0}to{opacity:1}}
+}
+

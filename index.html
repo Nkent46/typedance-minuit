@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#1a191b">
+<title>TypeDance -Minuit-!!</title>
+<link rel="stylesheet" href="d1_theatre_interface.css">
+<link rel="stylesheet" href="d2_story_theatre.css">
+<link rel="stylesheet" href="d3_tutorial.css">
+</head>
+<body>
+<main id="theatre" data-mode="title">
+<canvas id="stage" width="1600" height="900" aria-label="TypeDance -Minuit-!! · Dance and Quarrel stage"></canvas>
+<div class="matte"></div>
+<section id="title">
+<div class="paper"></div>
+<img id="cover" src="assets/cover.webp" alt="Lucien and Colette standing back to back">
+<div class="titleCopy">
+<svg class="crest" viewBox="0 0 460 100" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true">
+<path id="wing" d="M192 51C159 47 124 78 48 57Q17 47 4 58Q26 40 66 50T133 58C82 64 34 17 27 46M54 54C101 86 143 70 167 58M127 70Q177 64 184 78Q191 89 176 84Q169 79 185 68M162 52Q177 33 198 44"/>
+<use href="#wing" transform="translate(460 0) scale(-1 1)"/>
+<circle cx="230" cy="52" r="33"/><circle cx="230" cy="52" r="28"/>
+<path d="M230 2L235 38L249 32L244 47L268 52L244 56L249 71L235 64L230 99L225 64L211 71L216 56L192 52L216 47L211 32L225 38Z" fill="currentColor"/>
+<path d="M230 30L234 51L230 74L226 51Z" fill="#fff"/>
+<g fill="currentColor"><path d="M106 27L109 35L117 38L109 40L106 49L103 40L95 38L103 35ZM354 27L357 35L365 38L357 40L354 49L351 40L343 38L351 35Z"/></g>
+</svg>
+<h1>TypeDance <span>-Minuit-!!</span></h1>
+<div class="subhead"><i></i>DANCE <span>✦</span> QUARREL<i></i></div>
+<div class="casting">
+<button id="prev" aria-label="Previous character"><svg viewBox="0 0 22 30"><path d="M19 3 5 15 19 27"/></svg></button>
+<button id="choose" aria-label="Change character"><span>PLAY AS</span><b id="name">Lucien</b></button>
+<button id="next" aria-label="Next character"><svg viewBox="0 0 22 30"><path d="M3 3 17 15 3 27"/></svg></button>
+</div>
+<div class="stagePick"><span>STAGE</span><div id="stages" role="group" aria-label="Choose stage"><button data-stage="1" aria-label="Stage 1">01</button><button data-stage="2" aria-label="Stage 2">02</button><button data-stage="3" aria-label="Stage 3">03</button><button data-stage="4" aria-label="Stage 4">04</button><button data-stage="5" aria-label="Stage 5">05</button><button data-stage="6" aria-label="Stage 6">06</button><button data-stage="7" aria-label="Stage 7">07</button></div></div>
+<div id="modePick">
+<button id="start" class="modePick" aria-pressed="true"><span>Battle Mode</span><small>ENTER ↵</small></button>
+<button id="story" class="modePick" aria-pressed="false"><span>Story Mode</span><small>ENTER ↵</small></button>
+</div>
+<div class="settings"><div class="languages" id="language" role="group" aria-label="Dialogue language"><span>Dialogue</span><button data-lang="ja" lang="ja">日本語</button><button data-lang="en">English</button></div>
+<label><input type="checkbox" id="freePlay">Free Play</label></div>
+<div class="options">
+<span class="keyhint"><b>W A S D</b> Move　<b>J K L ;</b> Dance</span>
+<button id="guide" class="plain">How to play</button>
+</div>
+<div id="stageHint"></div>
+</div>
+<div class="soundtrack"><span class="meters"><i></i><i></i><i></i><i></i><i></i></span><i id="trackTitle"></i><em></em><span id="tempo"></span><em></em><span id="duration"></span><span id="temporary"></span></div>
+<div id="record"></div>
+</section>
+<section id="storyScene" aria-label="Story mode" hidden>
+  <div class="storyBar">
+    <button id="leaveStory">‹　Title</button>
+    <div><span>STORY</span>　✦　<span id="chapter"></span>　 /　<span id="storySong"></span></div>
+    <div id="storyLanguage" class="languages" role="group" aria-label="Dialogue language"><button data-lang="ja" lang="ja">日本語</button><button data-lang="en">English</button></div>
+  </div>
+  <canvas id="portraits" width="1600" height="900" aria-hidden="true"></canvas>
+  <div id="voices" aria-hidden="true"><img id="lucVoice" src="assets/lucTalk.gif" alt="" hidden><img id="maidVoice" src="assets/maidTalk.gif" alt="" hidden><img id="noelVoice" src="assets/noelTalk.gif" alt="" hidden><img id="margotVoice" src="assets/margotTalk.gif" alt="" hidden><img id="benoitVoice" src="assets/benoitTalk.gif" alt="" hidden>
+<img id="celesteVoice" src="assets/celesteTalk.gif" alt="" hidden><img id="inesVoice" src="assets/inesTalk.gif" alt="" hidden><img id="bisVoice" src="assets/bisTalk.gif" alt="" hidden></div>
+  <img id="homeward" hidden src="assets/gates.webp" alt="">
+  <article id="prose" hidden>
+    <div id="sceneTitle"><span id="place"></span><h2 id="episode"></h2></div>
+    <svg id="starHand" viewBox="-240 -170 480 340" aria-hidden="true" hidden>
+      <defs>
+        <linearGradient id="brass" x1="0" x2="0.9" y1="0.1" y2="1"><stop stop-color="#99784e"/><stop offset=".43" stop-color="#fff5d3"/><stop offset=".63" stop-color="#c3a26c"/><stop offset="1" stop-color="#8a6738"/></linearGradient>
+        <path id="pointe" d="M0 -57L9 -10L41 0L9 10L0 57L-9 10L-41 0L-9 -10Z"/>
+        <g id="quarter"><path d="M0 -136v13m0 -13v7" stroke-width="3"/><path d="M0 -136v7" transform="rotate(30)"/><path d="M0 -136v7" transform="rotate(60)"/></g>
+      </defs>
+      <g stroke="url(#brass)" fill="none">
+        <circle r="152" fill="#232429" stroke-width="4"/><circle r="145"/><circle r="136" stroke-width="2"/><circle r="95"/><circle r="88"/>
+        <ellipse rx="194" ry="33" transform="rotate(-24)"/><ellipse rx="194" ry="33" transform="rotate(24)"/>
+      </g>
+      <g stroke="#e1c69b" fill="none" stroke-width="2"><use href="#quarter"/><use href="#quarter" transform="rotate(90)"/><use href="#quarter" transform="rotate(180)"/><use href="#quarter" transform="rotate(270)"/></g>
+      <g fill="#ffedd0" text-anchor="middle" font-family="Georgia,serif" font-size="18">
+        <text y="-104">XII</text><text x="-115" y="6">IX</text><text x="115" y="6">III</text><text y="120">VI</text>
+      </g>
+      <g class="aligned"><path d="M0 -91L4 0L0 74L-4 0Z" fill="#e7d3ab"/><use href="#pointe" fill="url(#brass)" stroke="#fff4d4" stroke-width="1.5"/><path d="M0 -57V0L9 -10M0 57V0L-9 10M0 0H-41L-9 -10M0 0H41L9 10" fill="#b58f5c"/><circle r="5" fill="#302e30"/></g>
+      <g fill="#fff3d4"><use href="#pointe" transform="translate(-169 -75) scale(.23)"/><use href="#pointe" transform="translate(169 75) scale(.23)"/></g>
+    </svg>
+    <div id="letter" hidden>
+      <span class="postmark" lang="fr">PARIS<br>✦<br>MINUIT</span>
+      <span id="letterOffice"></span><b id="letterRecipient"></b><i id="letterSender"></i>
+    </div>
+    <div id="textPanel">
+      <div class="scriptHead"><span id="pageKind"></span><span id="pageNumber"></span></div>
+      <p id="pageText" aria-live="polite"></p>
+      <div class="readingButtons"><button id="previousPage"></button><button id="skipPrologue"></button><button id="readNext"></button></div>
+    </div>
+  </article>
+  <article id="exchange">
+    <div class="edition"><i></i><span id="rivalName"></span><i></i></div>
+    <blockquote id="storyCall"></blockquote>
+    <p id="callSubtitle"></p>
+  </article>
+  <div id="script">
+    <div class="scriptHead">
+      <span><b id="leadName"></b>　 /　 <span id="replyLabel">YOUR REPLY</span></span>
+      <span id="lineNumber">QUARREL</span>
+    </div>
+    <div id="storyContext"></div>
+    <div id="replySubtitle"></div><div id="storyReply" lang="en"></div>
+    <div id="readControls">
+      <button id="prevLine">‹　Previous</button>
+      <button id="reread"></button>
+      <button id="nextLine">Next　↵</button>
+    </div>
+  </div>
+</section>
+<section id="tutorial" aria-labelledby="lessonTitle" hidden>
+  <header>
+    <span class="lessonBrand">TypeDance <i>– Minuit –</i></span>
+    <span class="lessonChapter">STAGE 01　 /　 TUTORIAL</span>
+    <div class="languages" id="lessonLanguage">
+      <button data-lang="ja" lang="ja">日本語</button><button data-lang="en" lang="en">English</button>
+    </div>
+  </header>
+  <div id="lessonCaption"></div>
+  <article id="lessonCard">
+    <nav id="lessonTabs" aria-label="Tutorial">
+      <button><span>01</span> Move</button><button><span>02</span> Dance</button><button><span>03</span> Typing</button>
+    </nav>
+    <h2 id="lessonTitle"></h2>
+    <p id="lessonHint"></p>
+    <div id="lessonExercise">
+      <div id="lessonMove">
+        <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>
+      </div>
+      <div id="lessonDance" hidden>
+        <div><kbd>J</kbd></div><div><kbd>K</kbd></div><div><kbd>L</kbd></div><div><kbd>;</kbd></div>
+        <span id="lessonNote"></span>
+      </div>
+      <div id="lessonType" hidden>
+        <div id="lessonCall"></div>
+        <div id="lessonWord"></div>
+        <div id="lessonSpace"><kbd>Space</kbd><span></span></div>
+      </div>
+    </div>
+    <div id="lessonStatus" role="status"></div>
+    <footer>
+      <button id="skipTutorial"></button>
+      <button id="lessonNext"></button>
+    </footer>
+  </article>
+</section>
+<div id="border"><i></i><i></i><i></i><i></i></div>
+<div id="controls">
+<button id="mute" aria-label="Mute music" title="Mute music"><svg viewBox="0 0 32 32"><path d="M4 12H10L17 6V26L10 20H4Z" fill="currentColor"/><path id="waves" d="M21 11Q26 16 21 21M24 7Q33 16 24 25"/><path id="cross" d="M21 12L29 20M29 12L21 20"/></svg></button>
+<button id="fullscreen" aria-label="Toggle fullscreen" title="Fullscreen"><svg viewBox="0 0 32 32"><path d="M5 13V5H13M19 5H27V13M27 19V27H19M13 27H5V19"/></svg></button>
+<button id="pause" aria-label="Pause" title="Pause (Esc)" hidden><svg viewBox="0 0 32 32"><path d="M11 7V25M21 7V25" stroke-width="4"/></svg></button>
+</div>
+<aside id="overlay" hidden>
+<div id="manual" class="panel" hidden>
+<div class="eyebrow">✦　 TypeDance -Minuit-!! 　✦</div><h2>How to play</h2>
+<div class="lesson"><div><img id="stepExample" src="assets/lucDance.gif" alt=""></div>
+<article><h3>01　Dance</h3><p>Tap each symbol as it meets the ring. A four-beat countdown shows the next mode and its first prompt.</p>
+<div class="guideKeys"><kbd>J · Left</kbd><kbd>K · Reach</kbd><kbd>L · Dip</kbd><kbd>; · Right</kbd></div></article></div>
+<div class="lesson"><div class="travelKeys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></div><article><h3>02　Move</h3><p>A and D move left and right. W moves back, S brings you closer. Dance on the star for up to 50 extra points per step.</p></article></div>
+<div class="lesson"><div><img id="rapExample" src="assets/lucRap.gif" alt=""></div>
+<article><h3>03　Quarrel · Typing</h3><p>In Story, read one exchange and press Enter to start the duel. During Quarrel, type each line with spaces in four beats. Earn 20 points per correct key.</p></article></div>
+<button class="primary" id="closeGuide">Got it</button><p class="tip">ESC　 Pause or resume</p>
+</div>
+<div id="intermission" class="panel" hidden>
+<div class="eyebrow">✦　 INTERMISSION 　✦</div><h2>Paused</h2>
+<button class="primary" id="resume">Resume</button>
+<button class="plain" id="retry">Restart song</button>
+<button class="plain" id="back">Back to title</button>
+</div>
+<div id="summary" class="panel" hidden>
+<div class="eyebrow" id="winner"></div><h2 id="verdict"></h2>
+<div id="totals"><div><b id="you"></b><span id="youScore"></span></div><i>vs</i><div><b id="cpu"></b><span id="cpuScore"></span></div></div>
+<div id="grades"></div>
+<div id="metrics"></div><div id="positionScore"></div>
+<button class="primary" id="advanceStage" hidden>Next stage</button><button class="primary" id="again">Play again</button><button class="plain" id="afterLoss" hidden></button><button class="plain" id="review" hidden>Review dialogue</button><button class="plain" id="home">Back to title</button>
+</div>
+</aside>
+<div id="notice" role="alert" hidden></div>
+<audio id="music" src="assets/minuit.mp3" preload="none"></audio>
+<div id="bank" hidden>
+<audio id="secondTrack" src="assets/petals.mp3" preload="none"></audio>
+<audio id="thirdTrack" src="assets/wax.mp3" preload="none"></audio>
+<audio id="fourthTrack" src="assets/gaslight.mp3" preload="none"></audio>
+<audio id="fifthTrack" src="assets/starlight.mp3" preload="none"></audio>
+<audio id="sixthTrack" src="assets/chime.mp3" preload="none"></audio>
+<audio id="seventhTrack" src="assets/midnight.mp3" preload="none"></audio>
+<img id="hall" src="assets/mono.webp" alt="">
+<img id="market" src="assets/market.webp" alt="">
+<img id="galerie" src="assets/galerie.webp" alt="">
+<img id="bridge" src="assets/bridge.webp" alt="">
+<img id="observatory" src="assets/observatory.webp" alt="">
+<img id="fracture" src="assets/fracture.webp" alt="">
+<img id="inesTalk" src="assets/inesTalk.webp" alt="">
+<img id="bisTalk" src="assets/bisTalk.webp" alt="">
+<img id="bisDance" src="assets/bisDance.webp" alt="">
+<img id="bisRap" src="assets/bisRap.webp" alt="">
+<img id="inesCello" src="assets/inesCello.webp" alt="">
+<img id="margotTalk" src="assets/margotTalk.webp" alt="">
+<img id="benoitTalk" src="assets/benoitTalk.webp" alt="">
+<img id="celesteTalk" src="assets/celesteTalk.webp" alt="">
+<img id="margotDance" src="assets/margotDance.webp" alt="">
+<img id="benoitDance" src="assets/benoitDance.webp" alt="">
+<img id="celesteDance" src="assets/celesteDance.webp" alt="">
+<img id="margotRap" src="assets/margotRap.webp" alt="">
+<img id="benoitRap" src="assets/benoitRap.webp" alt="">
+<img id="celesteRap" src="assets/celesteRap.webp" alt="">
+<img id="noelDance" src="assets/noelDance.webp" alt="">
+<img id="noelRap" src="assets/noelRap.webp" alt="">
+<img id="lucTalk" src="assets/lucTalk.webp" alt="">
+<img id="maidTalk" src="assets/maidTalk.webp" alt="">
+<img id="noelTalk" src="assets/noelTalk.webp" alt="">
+<img id="lucDance" src="assets/lucDance.webp" alt="">
+<img id="maidDance" src="assets/maidDance.webp" alt="">
+<img id="lucRap" src="assets/lucRap.webp" alt="">
+<img id="maidRap" src="assets/maidRap.webp" alt="">
+<img id="otherStep" src="assets/maidDance.gif" alt="">
+<img id="otherRap" src="assets/maidRap.gif" alt="">
+</div>
+</main>
+<script src="a1_minuit_performance_score.js"></script>
+<script src="a2_midnight_scenario.js"></script>
+<script src="a3_story_english_first.js"></script>
+<script src="a4_story_english_middle.js"></script>
+<script src="a5_story_english_last.js"></script>
+<script src="b1_duel_judgment.js"></script>
+<script src="c1_glasshouse_stage.js"></script>
+<script src="c2_released_star_hand.js"></script>
+<script src="f1_story_dialogue.js"></script>
+<script src="f2_first_steps.js"></script>
+<script src="core_performance_director.js"></script>
+</body>
+</html>
