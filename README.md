@@ -31,3 +31,5 @@ If this game helped inspire your project, a note mentioning TypeDance -Minuit-!!
 - ブラウザー試験には Playwright と Chrome または Edge を使います。[テスト一覧](tests/) を参照してください。
 
 プログラムは MIT ライセンスです。作画・音楽・シナリオ・譜面の扱いは [実況・配信ガイドライン](STREAMING.txt) をご覧ください。
+
+[両主人公・全7章の等速プレイ確認](VERIFY_JPN.md)
