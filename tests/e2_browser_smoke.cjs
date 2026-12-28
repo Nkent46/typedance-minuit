@@ -87,7 +87,7 @@ async function run() {
     }
     await page.goto(pathToFileURL(target).href)
     await mode('title')
-    const gameTitle='TypeDance -Minuit-!!'
+    const gameTitle='TypeDance Minuit'
     assert.equal(await page.title(),gameTitle)
     assert.equal((await page.textContent('h1')).trim().replace(/\s+/g,' '),gameTitle)
     assert.ok((await page.textContent('.subhead')).includes('QUARREL'))

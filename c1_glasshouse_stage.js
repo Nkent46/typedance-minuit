@@ -544,7 +544,7 @@ function makeGlasshouse(canvas,hall,dancers,faces,cello,finale=false) {
     if(beat>=duel.beats-3.35){
       dial(center,453,224,words,beat,duel.beats,true)
       txt("TypeDance",center,412,48,ivory,"italic")
-      txt("-Minuit-!!",center,456,30,ivory,"italic")
+      txt("Minuit",center,456,30,ivory,"italic")
       txt(duel.words+" / "+words.length,center,493,21,blue,"label",3)
       return
     }

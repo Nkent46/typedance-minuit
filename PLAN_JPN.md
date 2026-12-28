@@ -1,4 +1,4 @@
-# TypeDance -Minuit-!!   /   正本   /   ゲーム仕様・設計図
+# TypeDance Minuit   /   正本   /   ゲーム仕様・設計図
 
 ## 目次
 

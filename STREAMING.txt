@@ -1,4 +1,4 @@
-TypeDance -Minuit-!!
+TypeDance Minuit
 実況・配信ガイドライン　/　Streaming and sharing
 2026-12-28
 
@@ -13,7 +13,7 @@ TypeDance -Minuit-!!
   ○ プレイ中のゲーム内音楽をそのまま流せます。
   ○ 広告、投げ銭、メンバーシップ、スポンサーによる収益化もできます。
 
-タイトルや概要欄に「TypeDance -Minuit-!!」と添えていただけるとうれしいです。
+タイトルや概要欄に「TypeDance Minuit」と添えていただけるとうれしいです。
 終盤の内容にはネタバレのひとことをおすすめします。どちらも任意です。
 動画に MIT ライセンスの全文を表示する必要はありません。
 
@@ -45,7 +45,7 @@ organizations may do so without contacting the creators first.
   • Keep the in-game soundtrack audible during play.
   • Earn revenue from ads, tips, memberships and sponsorships.
 
-A mention of TypeDance -Minuit-!! and a spoiler warning for late scenes
+A mention of TypeDance Minuit and a spoiler warning for late scenes
 are appreciated and optional. Videos need no on-screen license text.
 
 Sharing the game and using its assets

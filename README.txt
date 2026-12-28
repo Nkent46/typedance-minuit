@@ -1,4 +1,4 @@
-TypeDance -Minuit-!!
+TypeDance Minuit
 全7章のダンス＆タイピングゲーム　/　A seven-chapter dance and typing game
 
 はじめに
@@ -18,7 +18,7 @@ TypeDance -Minuit-!!
   Esc          練習のスキップ、本番の一時停止・再開
 
 もし作品づくりでこのゲームを参考にしてくださったら、どこかに
-「TypeDance -Minuit-!! を参考にしました」とひと言添えていただけるとうれしいです。
+「TypeDance Minuit を参考にしました」とひと言添えていただけるとうれしいです。
 この紹介は任意で、義務ではありません。コードを複製・再配布するときの
 MIT ライセンスの表示条件とは別です。
 
@@ -46,7 +46,7 @@ Controls
   Esc          Skip the tutorial or pause and resume a battle
 
 If this game helped inspire your project, we would appreciate a mention
-of TypeDance -Minuit-!! This acknowledgment is entirely optional.
+of TypeDance Minuit. This acknowledgment is entirely optional.
 The MIT notice requirements still apply to copies or substantial portions
 of the program code.
 
@@ -54,7 +54,7 @@ Streams, videos and monetized gameplay are welcome. See STREAMING.txt for
 permissions and media terms. LICENSE.txt covers the program code under MIT.
 
 Credits / 制作
-  TypeDance -Minuit-!! contributors
+  TypeDance Minuit contributors
   制作支援 / AI-assisted development, writing and localization    Codex, Gemini
   作画 / Illustrations                                         ImageGen
   インストゥルメンタル / Instrumentals                         Sound

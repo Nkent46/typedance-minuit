@@ -313,7 +313,7 @@ function createStoryDialogue({portraits,voices,names,save,load,archive,english,b
   function chapterLabel() {
     if(part==="ending"){
       el("chapter").textContent="FIN"
-      el("storySong").textContent="TypeDance -Minuit-!!"
+      el("storySong").textContent="TypeDance Minuit"
       return
     }
     el("chapter").textContent="STAGE "+pad(number)+" / 07"

@@ -1,4 +1,4 @@
-# TypeDance -Minuit-!!   /   GAME DESIGN   /   ENGLISH EDITION
+# TypeDance Minuit   /   GAME DESIGN   /   ENGLISH EDITION
 
 ## Contents
 
